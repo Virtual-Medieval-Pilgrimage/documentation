@@ -1,6 +1,6 @@
 title: Virtual Medieval Pilgrimage Documentation
 description: A toolkit for creating a virtual-medieval-pilgrimage web site
-remote_theme: just-the-docs/just-the-docs
+theme: just-the-docs
 url: https://vmp.kalanicraig.com/documentation
 
 aux_links:
